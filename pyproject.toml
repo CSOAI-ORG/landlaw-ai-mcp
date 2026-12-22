@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "landlaw-ai-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "Landlaw Ai tools for AI agents. Capabilities: search land registry, check planning permission, explain covenant. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,6 +25,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+landlaw-ai-mcp = "server:main"
 landlaw_ai_mcp = "server:main"
 
 [tool.pytest.ini_options]
