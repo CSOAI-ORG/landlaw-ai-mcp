@@ -8,7 +8,7 @@ Stamp Duty calculations, Section 21/8 notices, and right of way analysis.
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import re
 import time
